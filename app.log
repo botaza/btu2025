@@ -1,0 +1,88 @@
+2025-07-30 00:54:26,781 - Bot: Btu2025_bot [@Btu2025_bot]
+2025-07-30 00:54:26,782 - Start polling.
+2025-07-30 00:54:46,618 - Начало лога:
+2025-07-30 00:54:46,619 - Подключается к боту (id -- username -- firstname  -- lastname):
+2025-07-30 00:54:46,619 - 1049416300
+2025-07-30 00:54:46,619 - None
+2025-07-30 00:54:46,619 - Artem
+2025-07-30 00:54:46,619 - None
+2025-07-30 00:55:50,483 - Stop polling...
+2025-07-30 00:55:50,484 - Cause exception while getting updates.
+Traceback (most recent call last):
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\bot\api.py", line 139, in make_request
+    async with session.post(url, data=req, **kwargs) as response:
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\client.py", line 1482, in __aenter__
+    self._resp: _RetType = await self._coro
+                           ^^^^^^^^^^^^^^^^
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\client.py", line 770, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\client.py", line 748, in _connect_and_send_request
+    await resp.start(conn)
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\client_reqrep.py", line 532, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\streams.py", line 672, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 380, in start_polling
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\bot\bot.py", line 97, in get_updates
+    result = await self.request(api.Methods.GET_UPDATES, payload)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\bot\base.py", line 208, in request
+    return await api.make_request(self.session, self.server, self.__token, method, data, files,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\bot\api.py", line 142, in make_request
+    raise exceptions.NetworkError(f"aiohttp client throws an error: {e.__class__.__name__}: {e}")
+aiogram.utils.exceptions.NetworkError: Aiohttp client throws an error: ServerDisconnectedError: Server disconnected
+2025-07-30 00:55:50,581 - Goodbye!
+2025-07-30 00:55:53,325 - Bot: Btu2025_bot [@Btu2025_bot]
+2025-07-30 00:55:53,326 - Start polling.
+2025-07-30 00:56:32,510 - Начало лога:
+2025-07-30 00:56:32,510 - Подключается к боту (id -- username -- firstname  -- lastname):
+2025-07-30 00:56:32,511 - 1049416300
+2025-07-30 00:56:32,511 - None
+2025-07-30 00:56:32,511 - Artem
+2025-07-30 00:56:32,511 - None
+2025-07-30 00:56:48,006 - Stop polling...
+2025-07-30 00:56:48,008 - Cause exception while getting updates.
+Traceback (most recent call last):
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\bot\api.py", line 139, in make_request
+    async with session.post(url, data=req, **kwargs) as response:
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\client.py", line 1482, in __aenter__
+    self._resp: _RetType = await self._coro
+                           ^^^^^^^^^^^^^^^^
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\client.py", line 770, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\client.py", line 748, in _connect_and_send_request
+    await resp.start(conn)
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\client_reqrep.py", line 532, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiohttp\streams.py", line 672, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\dispatcher\dispatcher.py", line 380, in start_polling
+    updates = await self.bot.get_updates(
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\bot\bot.py", line 97, in get_updates
+    result = await self.request(api.Methods.GET_UPDATES, payload)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\bot\base.py", line 208, in request
+    return await api.make_request(self.session, self.server, self.__token, method, data, files,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\justf\AppData\Local\Programs\Python\Python312\Lib\site-packages\aiogram\bot\api.py", line 142, in make_request
+    raise exceptions.NetworkError(f"aiohttp client throws an error: {e.__class__.__name__}: {e}")
+aiogram.utils.exceptions.NetworkError: Aiohttp client throws an error: ServerDisconnectedError: Server disconnected
+2025-07-30 00:56:48,015 - Goodbye!
